@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dream Royal</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="Logo.jpg">
+</head>
+<body>
+
+<!-- 🔝 الهيدر -->
+<div class="header">
+
+    <div class="left">
+        <img src="home.svg" class="icon" onclick="goHome()">
+        
+    </div>
+
+    <div class="center">
+        <img src="image.png" class="logo">
+    </div>
+
+    <div class="right">
+        <img src="menu.svg" class="icon" onclick="openMenu()">
+    </div>
+
+</div>
+
+<!-- 📋 القائمة الجانبية -->
+<div class="side-menu" id="menu">
+    <span class="close-btn" onclick="closeMenu()">✕</span>
+
+    <a href="#about">من نحن</a>
+    <a href="#community">الاحصائيات</a>
+    <a href="#social">روابط السيرفر</a>
+</div>
+
+<div class="overlay" id="overlay" onclick="closeMenu()"></div>
+
+<!-- 👤 تعريف -->
+<section id="about" class="section">
+    <h2>من نحن</h2>
+    <p>سيرفر دريم رويال يقدم تجربة مميزة لي قراند الحياة الواقعية بمنصتي.
+      نحرص دائماً على الاحترام و المساواة بين الجميع. الـجـمـيـع سـواسـيـة مـع احـتـرام مـتـبـادل.
+      نـوفـر أفـكـارًا وسـيـنـاريـوهـات ارتـجـالـيـة حـصـريـة ومـتـنـوعـة تـضـاف لـلـلـعـب واقـعـيـة أكـثـر، مـع تـركـيـز عـلـى تـقـمـص الـشـخـصـيـة بـحـنـكـة وتـفـكـيـر عـالـي</p>
+</section>
+
+<img class="banar" src="Line.jpg" alt="">
+<section id="community" class="community">
+  <h2>الاحصائيات</h2>
+
+  <div class="stats">
+
+    <div class="stat">
+      <span class="icon"></span>
+      <h3>50+</h3>
+      <p>عدد الادارين</p>
+    </div>
+
+    <div class="stat">
+      <span class="icon"></span>
+      <h3>1500+</h3>
+      <p>عدد الاقيام</p>
+    </div>
+
+    <div class="stat">
+      <span class="icon"></span>
+      <h3>4270+</h3>
+      <p>أعضاء ديسكورد</p>
+    </div>
+
+  </div>
+
+</section>
+
+<img class="banar" src="Line.jpg" alt="">
+
+
+<section class="section" id="social">
+        
+        <h2>روابط السيرفر</h2>
+
+      
+      <div class="social">
+        <a
+          href="https://www.tiktok.com/@b2.pr?_t=8hyqO4hU3uc&_r=1"
+          ><img src="tiktok.svg" class="socialMedia img" alt="حسابي تيك توك"
+        /></a>
+        <a
+          href="https://discord.gg/D-R1"
+          ><img src="discord.svg"socialMedia img" alt="حسابي ديسكورد"
+        /></a>
+      </div>
+    </section>
+
+<script src="script.js"></script>
+</body>
+</html>
